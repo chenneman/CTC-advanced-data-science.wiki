@@ -2,3 +2,25 @@
 In the attached document you can find an excel sheet whith the project backlog, including the assigned team members, deadline dates and priorities. 
 
 [Project backlog .xlsx](https://github.com/user-attachments/files/22656636/Project.backlog.xlsx)
+
+# Backlog diary
+
+## Week 2
+We've met the team and are getting to know our project.
+
+## Week 3
+As a team we've had a look at the data, and tried to understand the data. Olaf did some research on the possible visualisation, while Bente and Charlotte started designing the project backlog. During these tasks we've prepared questions for the introduction meeting. 
+
+During the meeting on Sep 18 all our questions were answered. It was very helpfull. We wrote down everything that Jaap adviced us, so we can work on that next week!
+Charlotte made a google drive, where Jaap will add some extra datasets and additional information.
+
+## Week 4
+We've taken a look at all the data in the drive as a team, and concluded that we will focus on the data of Bucharest as this dataset is the most complete for booking and sensor data. Bente and Charlotte added the project backlog to GitHub issues. Olaf designed the planned tech stack, and YuJung described the user story. As a team we've redefined our research questions. We've handed in our first milestone on 23-sept. 
+
+
+## Week 5
+We've taken a better look at the data, but even the dataset of Bucharest wasn't complete, we will discuss this on Wednesday with Jaap. Charlotte and YuJing made some additional plots to understand the sensor data for the smart-zones in Bucharest. In the mean time Bente explored all the information in the drive to fully understand the concept of the smart zones, while Olaf investigated a suitable algorithm to work with. 
+
+On Wednesday we've had a meeting with Jaap, as a team. Jaap explained that we should first focus on only the sensor data and neglect the booking data. He also explained that Utrecht will be the most interesting city to start with. This meeting was really helpful. We've also planned a date to visit the office of CTC and play a padel match! 
+After this meeting we're ready to start with feature engineering next week!
+
