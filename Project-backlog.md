@@ -1,6 +1,9 @@
 # Project Backlog 
 In the attached document you can find an excel sheet whith the project backlog, including the assigned team members, deadline dates and priorities. 
 
+<img width="1055" height="603" alt="image" src="https://github.com/user-attachments/assets/414e40e0-21e8-4972-8dc2-184310ef9890" />
+
+
 [Project backlog .xlsx](https://github.com/user-attachments/files/22656636/Project.backlog.xlsx)
 
 # Backlog diary
