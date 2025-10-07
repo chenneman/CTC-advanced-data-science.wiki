@@ -29,6 +29,8 @@ After this meeting we're ready to start with feature engineering next week!
 Later that week charlotte redesigned the product backlog and created a wiki. 
 
 ## Week 6
-On Tueseday we've met with the team and with Rafael. Olaf started already with making a simple model. During the meeting Bente updated our RQ's as we just recieved feedback on them. In the meantime Charlotte and Olaf went looking into finding out what rolls and lags will be good to use. A little later JuYung arrived and he started at updating the plots for Gouda, as we changed our city to Gouda during the last meeting. When all of this was done, we started making the presentation for Thursday as a team.
+On Tueseday we've met with the team and with Rafael. Olaf started already with making a simple model. During the meeting Bente updated our RQ's as we just recieved feedback on them and cleaned our document to make sure that everyting is explained and clear. In the meantime Charlotte and Olaf went looking into finding out what rolls and lags will be good to use. JuYung started updating the plots for Utrecht, as we changed our city to Utrecht during the last meeting and made a filter to filter out the different sensors for the locations. When all of this was done, we started making the presentation for Thursday as a team. JuYung foccessed on the model evaluation, Bente focusses on the problem understanding and definition and the research questions and the next steps, Charlotte focussed on making graphs to evaluate the results of the first model to make a comparison between test data and predicted data, and olaf focussed on how to explain our model. 
+
+
 
 
