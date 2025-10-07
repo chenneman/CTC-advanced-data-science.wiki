@@ -22,8 +22,11 @@ We've taken a look at all the data in the drive as a team, and concluded that we
 
 
 ## Week 5
-We've taken a better look at the data, but even the dataset of Bucharest wasn't complete, we will discuss this on Wednesday with Jaap. Charlotte and YuJing made some additional plots to understand the sensor data for the smart-zones in Bucharest. In the mean time Bente explored all the information in the drive to fully understand the concept of the smart zones, while Olaf investigated a suitable algorithm to work with. 
+On Tueseday we've taken a better look at the data, but even the dataset of Bucharest wasn't complete, we will discuss this on Wednesday with Jaap. Charlotte and YuJing made some additional plots to understand the sensor data for the smart-zones in Bucharest. In the mean time Bente explored all the information in the drive to fully understand the concept of the smart zones, while Olaf investigated a suitable algorithm to work with. 
 
 On Wednesday we've had a meeting with Jaap, as a team. Jaap explained that we should first focus on only the sensor data and neglect the booking data. He also explained that Utrecht will be the most interesting city to start with. This meeting was really helpful. We've also planned a date to visit the office of CTC and play a padel match! 
 After this meeting we're ready to start with feature engineering next week!
 
+Later that week charlotte redesigned the product backlog and created a wiki. 
+
+## Week 6
