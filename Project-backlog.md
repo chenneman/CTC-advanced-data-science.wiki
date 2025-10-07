@@ -1,10 +1,9 @@
 # Project Backlog 
 In the attached document you can find an excel sheet whith the project backlog, including the assigned team members, deadline dates and priorities. 
 
-<img width="1055" height="603" alt="image" src="https://github.com/user-attachments/assets/414e40e0-21e8-4972-8dc2-184310ef9890" />
+<img width="1035" height="602" alt="image" src="https://github.com/user-attachments/assets/b216b97c-dbc4-4065-8ccc-4fefbf7d448f" />
 
-
-[Project backlog .xlsx](https://github.com/user-attachments/files/22656636/Project.backlog.xlsx)
+[Project backlog .xlsx](https://github.com/user-attachments/files/22741720/Project.backlog.xlsx)
 
 # Backlog diary
 
@@ -30,3 +29,6 @@ After this meeting we're ready to start with feature engineering next week!
 Later that week charlotte redesigned the product backlog and created a wiki. 
 
 ## Week 6
+On Tueseday we've met with the team and with Rafael. Olaf started already with making a simple model. During the meeting Bente updated our RQ's as we just recieved feedback on them. In the meantime Charlotte and Olaf went looking into finding out what rolls and lags will be good to use. A little later JuYung arrived and he started at updating the plots for Gouda, as we changed our city to Gouda during the last meeting. When all of this was done, we started making the presentation for Thursday as a team.
+
+
