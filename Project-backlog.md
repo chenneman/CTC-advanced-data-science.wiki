@@ -1,9 +1,11 @@
 # Project Backlog 
 In the attached document you can find an excel sheet whith the project backlog, including the assigned team members, deadline dates and priorities. 
 
-<img width="1035" height="602" alt="image" src="https://github.com/user-attachments/assets/b216b97c-dbc4-4065-8ccc-4fefbf7d448f" />
+<img width="725" height="483" alt="image" src="https://github.com/user-attachments/assets/84dc6f77-728d-4e4a-9ad3-2d6310f06b73" />
 
-[Project backlog .xlsx](https://github.com/user-attachments/files/22741720/Project.backlog.xlsx)
+
+[Project backlog .xlsx](https://github.com/user-attachments/files/22907581/Project.backlog.xlsx)
+
 
 # Backlog diary
 
@@ -35,4 +37,9 @@ On Tueseday we've met with the team and with Rafael. Olaf started already with m
 On Thursday 09-10 we've had the midterm meeting. Jaap, Iskandar, Mahnam and Rafael joined this meeting. Jaap and Iskandar's overall thougth of our project was good. They thought that it was a clear presentation and we're good on our way. They also mentioned that they think xgboost sounds like a good method but they dont know any insides ofcourse. 
 Jaap also mentioned that they are really happy with the heatmaps, they show a good and clear overview of the occupancy. He did mention that this might be a little to "hard" to read for a truck driver who is on his way, so we should also think of a easier way to present the results for the drivers (for example a person orange/red/ green). So one of our steps that we will take along is a little exploration in how we should translate the data into clear visuals. Besides that, we should also try to have a look if we can give reccomendations to truck drivers on when to come. 
 We will take the notes of this meeting with us to the next weeks. 
+
+
+## Week 7
+Tuesday was the first day that we've continued working on our project after our midterm meeting. We've made a plan on what we should do for now (what to prioritize), as we dont have a lot of time anymore before the final deadline. Charlotte and Bente started the day with focussing on how to display the results to the users of the smart zones as this was one of the feedback points, and Olaf continued with model evaluation. Olaf discussed with Rafael that we dont have to spend a lot of time anymore on parameter tuning.
+Later we had a discussion with Rafael about his feedback on our work so far. After that we went to Mahnam, to have a meeting about where we are yet and how it's going. After that meeting we continued working. YuJung started to focus on how to incude multiple sensors into the model after a short team brainstorm on that topic. Bente started on making a design for the CTC dashboard after another team brainstorm on that topic. Olaf and Charlotte tried to fix the prediction model to make sure that the model also can predict one week ahead. After that Charlotte continued with the model evaluation while Olaf tried to clean our code a bit. Later Charlotte already started on the report and putting all the information that we have into it. YuJung, Bente and Olaf had a look at that later this week. 
 
