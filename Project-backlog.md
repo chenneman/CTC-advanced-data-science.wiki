@@ -1,10 +1,8 @@
 # Project Backlog 
 In the attached document you can find an excel sheet with the project backlog, including the assigned team members, deadline dates and priorities. 
 
-<img width="725" height="483" alt="image" src="https://github.com/user-attachments/assets/84dc6f77-728d-4e4a-9ad3-2d6310f06b73" />
-
-[Backlog 27 oct.xlsx](https://github.com/user-attachments/files/23168958/Backlog.27.oct.xlsx)
 <img width="1372" height="891" alt="Scherm­afbeelding 2025-10-27 om 17 25 53" src="https://github.com/user-attachments/assets/d1415aa6-6a78-4a8e-87ec-e77d0a4f7b60" />
+[Backlog 27 oct.xlsx](https://github.com/user-attachments/files/23168958/Backlog.27.oct.xlsx)
 
 
 
