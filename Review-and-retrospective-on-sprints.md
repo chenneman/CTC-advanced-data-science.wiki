@@ -20,8 +20,7 @@ We were unable to fully complete this sprint. In fact, work still needs to be do
 In week 1.8, we still had to finish the activities from Sprint 4 and to clean up the code and write the markdowns. For this, we met on Tuesday, October 21th. We made great strides then and were also able to partially update the report. Ultimately, we divided the tasks to ensure that we could be nearly ready with the report and the code by Sunday evening, October 26th. On Monday, October 27th, we had a final meeting to discuss everyone's comments. This was a valuable meeting, as some adjustments still needed to be made in the area of hyperparameter tuning. Because of this, we couldn't submit it that same evening as planned. On Tuesday morning, October 28th, a final check was performed, and we were able to submit everything. Looking back, a lot had to be done for this sprint, but we all put in many hours in our own free time to complete it. It was a lot, but achievable.
 
 # Sprint 6
-Dezelfde dag nog zijn we gelijk na de presentatie workshop (op dinsdag 28th oct) bezig gegaan..
-
+After the workshop on how to make a good presentation, we've made a start with the team and devided the tasks. Everybody completed their task in time and everybody is happy with the final result. We look back at a good project with proper team work!
 
 
 
