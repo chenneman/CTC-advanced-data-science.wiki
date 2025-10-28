@@ -4,6 +4,10 @@ In this wiki we're keeping track of our project backlog including the backlog di
 Milestone 1: 
 [Milestone I](https://github.com/chenneman/CTC-advanced-data-science/wiki/Milestone-I)
 
+Milestone III: 
+[Milestone III](https://github.com/chenneman/CTC-advanced-data-science/wiki/Milestone-III)
+
+
 Project backlog + backlog diary:
 [Project backlog](https://github.com/chenneman/CTC-advanced-data-science/wiki/Project-backlog)
 
